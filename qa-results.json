@@ -1,56 +1,47 @@
-[
-  {
-    "viewport": [
-      1920,
-      1080
-    ],
-    "samples": 49,
-    "issues": [],
-    "errors": []
-  },
-  {
-    "viewport": [
-      2560,
-      1440
-    ],
-    "samples": 49,
-    "issues": [],
-    "errors": []
-  },
-  {
-    "viewport": [
-      1440,
-      900
-    ],
-    "samples": 49,
-    "issues": [],
-    "errors": []
-  },
-  {
-    "viewport": [
-      1280,
-      720
-    ],
-    "samples": 49,
-    "issues": [],
-    "errors": []
-  },
-  {
-    "viewport": [
-      390,
-      844
-    ],
-    "samples": 49,
-    "issues": [],
-    "errors": []
-  },
-  {
-    "viewport": [
-      360,
-      800
-    ],
-    "samples": 49,
-    "issues": [],
-    "errors": []
-  }
-]
+{
+  "viewports": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "issues": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "issues": []
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "issues": []
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "issues": []
+    }
+  ],
+  "errors": []
+}

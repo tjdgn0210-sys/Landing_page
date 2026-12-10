@@ -1,92 +1,98 @@
 [
   {
-    "path": "assets/arrival.webp",
+    "file": "assets/arrival.webp",
     "bytes": 504082,
     "width": 1672,
-    "height": 941,
-    "source": "Existing AI-generated concept art"
+    "height": 941
   },
   {
-    "path": "assets/cockpit.webp",
+    "file": "assets/cockpit.webp",
     "bytes": 186652,
     "width": 1672,
-    "height": 466,
-    "source": "AI-generated concept art; cropped panoramic frame"
+    "height": 466
   },
   {
-    "path": "assets/concept-film.mp4",
+    "file": "assets/concept-film.mp4",
     "bytes": 5225723,
-    "codec_name": "h264",
-    "width": 1600,
-    "height": 900,
-    "duration": "12.000000",
-    "source": "Existing image-motion concept reel; not continuous video or gameplay"
+    "media": [
+      {
+        "codec_name": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration": "12.000000"
+      }
+    ],
+    "origin": "Image-motion edit of existing generated concept art; not continuous footage."
   },
   {
-    "path": "assets/core.webp",
+    "file": "assets/core.webp",
     "bytes": 203904,
     "width": 1672,
-    "height": 467,
-    "source": "AI-generated concept art; cropped panoramic frame"
+    "height": 467
   },
   {
-    "path": "assets/frost.webp",
+    "file": "assets/frost.webp",
     "bytes": 616886,
     "width": 1672,
-    "height": 941,
-    "source": "Existing AI-generated concept art"
+    "height": 941
   },
   {
-    "path": "assets/gateway.webp",
+    "file": "assets/gateway.webp",
     "bytes": 176846,
     "width": 1672,
-    "height": 467,
-    "source": "AI-generated concept art; cropped panoramic frame"
+    "height": 467
   },
   {
-    "path": "assets/mark.svg",
+    "file": "assets/mark.svg",
     "bytes": 256
   },
   {
-    "path": "assets/orbit.webp",
+    "file": "assets/opening-loop.mp4",
+    "bytes": 6335578,
+    "media": [
+      {
+        "codec_name": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration": "6.000000"
+      }
+    ],
+    "origin": "Image-motion edit of existing generated concept art; not continuous footage."
+  },
+  {
+    "file": "assets/orbit.webp",
     "bytes": 571124,
     "width": 1672,
-    "height": 941,
-    "source": "Existing AI-generated concept art"
+    "height": 941
   },
   {
-    "path": "assets/return.webp",
+    "file": "assets/return.webp",
     "bytes": 172610,
     "width": 1672,
-    "height": 466,
-    "source": "AI-generated concept art; cropped panoramic frame"
+    "height": 466
   },
   {
-    "path": "assets/runner.webp",
+    "file": "assets/runner.webp",
     "bytes": 551596,
     "width": 1122,
-    "height": 1402,
-    "source": "Existing AI-generated concept art"
+    "height": 1402
   },
   {
-    "path": "assets/seer.webp",
+    "file": "assets/seer.webp",
     "bytes": 447268,
     "width": 1122,
-    "height": 1402,
-    "source": "Existing AI-generated concept art"
+    "height": 1402
   },
   {
-    "path": "assets/warden.webp",
+    "file": "assets/warden.webp",
     "bytes": 581644,
     "width": 1122,
-    "height": 1402,
-    "source": "Existing AI-generated concept art"
+    "height": 1402
   },
   {
-    "path": "assets/wastes.webp",
+    "file": "assets/wastes.webp",
     "bytes": 610378,
     "width": 1672,
-    "height": 941,
-    "source": "Existing AI-generated concept art"
+    "height": 941
   }
 ]
