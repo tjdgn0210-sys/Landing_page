@@ -1,0 +1,92 @@
+[
+  {
+    "path": "assets/arrival.webp",
+    "bytes": 504082,
+    "width": 1672,
+    "height": 941,
+    "source": "Existing AI-generated concept art"
+  },
+  {
+    "path": "assets/cockpit.webp",
+    "bytes": 186652,
+    "width": 1672,
+    "height": 466,
+    "source": "AI-generated concept art; cropped panoramic frame"
+  },
+  {
+    "path": "assets/concept-film.mp4",
+    "bytes": 5225723,
+    "codec_name": "h264",
+    "width": 1600,
+    "height": 900,
+    "duration": "12.000000",
+    "source": "Existing image-motion concept reel; not continuous video or gameplay"
+  },
+  {
+    "path": "assets/core.webp",
+    "bytes": 203904,
+    "width": 1672,
+    "height": 467,
+    "source": "AI-generated concept art; cropped panoramic frame"
+  },
+  {
+    "path": "assets/frost.webp",
+    "bytes": 616886,
+    "width": 1672,
+    "height": 941,
+    "source": "Existing AI-generated concept art"
+  },
+  {
+    "path": "assets/gateway.webp",
+    "bytes": 176846,
+    "width": 1672,
+    "height": 467,
+    "source": "AI-generated concept art; cropped panoramic frame"
+  },
+  {
+    "path": "assets/mark.svg",
+    "bytes": 256
+  },
+  {
+    "path": "assets/orbit.webp",
+    "bytes": 571124,
+    "width": 1672,
+    "height": 941,
+    "source": "Existing AI-generated concept art"
+  },
+  {
+    "path": "assets/return.webp",
+    "bytes": 172610,
+    "width": 1672,
+    "height": 466,
+    "source": "AI-generated concept art; cropped panoramic frame"
+  },
+  {
+    "path": "assets/runner.webp",
+    "bytes": 551596,
+    "width": 1122,
+    "height": 1402,
+    "source": "Existing AI-generated concept art"
+  },
+  {
+    "path": "assets/seer.webp",
+    "bytes": 447268,
+    "width": 1122,
+    "height": 1402,
+    "source": "Existing AI-generated concept art"
+  },
+  {
+    "path": "assets/warden.webp",
+    "bytes": 581644,
+    "width": 1122,
+    "height": 1402,
+    "source": "Existing AI-generated concept art"
+  },
+  {
+    "path": "assets/wastes.webp",
+    "bytes": 610378,
+    "width": 1672,
+    "height": 941,
+    "source": "Existing AI-generated concept art"
+  }
+]
